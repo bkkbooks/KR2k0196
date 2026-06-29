@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR2k0196/chant/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 交州記竹鼠竹鼠如小猫大食竹根出封溪縣金踶屐趙嫗者九真軍安縣女子乳長數尺不家入山聚群盜常著金檎踶屐古度樹古度樹不花而實實從皮中出大如安石榴色赤可食其實中如有蒲梨者取之為粽數日不煮皆化成蟲如蟻有翼穿皮飛出著屋正黑多感子多感子黃色圍一寸椰漿椰子有槳截花以竹筒承其汁作酒飲之亦醉也合浦杉合浦東二百里有一杉樹葉落入風入洛陽城內漢時善相者云此休徵當出王者故遣千人伐樹役夫多死三百人坐斷株上食過足相容土肉為臛九真太守陶璜立郡築城於土穴中得一白色形似蠶蛹無頭長數十丈大餘圍軟軟動莫能名割腹有肉如猪豚遂以為臛甚香羹璜啖一杯三軍盡食黌炙黌魚其形如龜十二足子如麻子可為醬色黑足似蟹在腹雌負雄而行南方作炙噉之
+  hash: sha256:752bc4f678d8a4127f4d1348c041128dec0c77c2fae542e7c029148be2d69f12
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR2k0196_CHANT_001-1a.1-h}
+metadata:
+  title: 交州記一卷
+  edition:
+    short: chant
+  source:
+    repository: tls-texts
+    path: data/tls/KR2k0196.xml
+hash: sha256:4f2e531cacb21b6e6c5d4d9658b058a64d225cda8f075d9c24a11a421e63b4db
